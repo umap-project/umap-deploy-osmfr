@@ -9,5 +9,7 @@ on https://dev.umap-project.org).
 - remote env (for secrets) goes in env/{FLAVOUR}
 - local configuration (var used when running deployement) goes in local/{FLAVOUR}
 
-Then run, eg. for dev server
-    FLAVOUR=dev make help
+Then run `just` to list the recipes, and set the flavour when running one,
+eg. for dev server
+
+    just flavour=dev deploy
