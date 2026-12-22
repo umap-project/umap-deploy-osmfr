@@ -18,9 +18,11 @@ DATABASES = {
         "ENGINE": "django.contrib.gis.db.backends.postgis",
         "NAME": "umap",
         "PORT": 5432,
+        "OPTIONS": {
+            "pool": {"min_size": 4, "max_size": 20},
+        },
     }
 }
-CONN_MAX_AGE = 60
 
 CACHES = {
     "default": {
